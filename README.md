@@ -1,107 +1,42 @@
-<!-- BANNER / HEADER -->
-<h1 align="center">👋 Olá, eu sou o Rodrigo Ferreira</h1>
-<h3 align="center">Desenvolvedor Formado | Focado em criar soluções práticas e eficientes</h3>
+# Rodrigo Ferreira
 
-<p align="center">
-  <a href="https://api.whatsapp.com/send?phone=5521985335344">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-    <a href="https://mail.google.com/mail/?view=cm&to=contato.rodrigo.tech@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/rodrigo-ferreira-325527272/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+**Analista de TI Júnior — Suporte/Service Desk, Dados/BI e Automação**
 
----
+Rio de Janeiro/RJ · Remoto (exercido do Rio) ou presencial/híbrido na cidade do Rio · Início imediato
 
-## 🎯 Sobre Mim
+[Portfólio](https://rodrigoferreiratech.com.br) · [LinkedIn](https://www.linkedin.com/in/rodrigo-ferreira-dev-br) · [E-mail](mailto:contato.rodrigo.tech@gmail.com)
 
-Analista de TI & Desenvolvedor de Software graduado em Análise e Desenvolvimento de Sistemas (2025). Tenho foco em Automação de Processos, Inteligência de Dados e Eficiência Operacional.Com experiência prática na Transpetro (Petrobras Transporte S.A), desenvolvi soluções que digitalizaram fluxos de inspeção e auditoria utilizando o ecossistema Power Platform e ferramentas de dados
+## Sobre
 
-🚀 No que estou focado:
+Sou formado em Análise e Desenvolvimento de Sistemas pelo IBMR (dez/2025). Atuo com suporte técnico e service desk, análise de dados/BI e automação de processos, conectando atendimento ao usuário, organização de informações e soluções práticas.
 
-- Desenvolvimento Backend & Automação: Criação de scripts e aplicações utilizando Python e Java
-- Inteligência de Dados: Modelagem e manipulação de bancos de dados (SQL, MySQL, PostgreSQL) e criação de dashboards estratégicos no Power BI.
-- Arquitetura e DevOps: Uso de Docker para containerização de aplicações e ambientes de desenvolvimento profissionais
-- Desenvolvimento Web: Construção de interfaces funcionais e responsivas com HTML & CSS.
+Na Transpetro (Petrobras Transporte), como estagiário de TI, trabalhei com suporte/service desk, sistemas e infraestrutura, Power Automate, Power Apps, Power BI e dashboards de KPIs. Também atuei com automação e IA usando n8n, APIs e integrações (ConexuScript) e com suporte técnico N1/N2 (LetraJato 3D).
 
----
+## Áreas de atuação
 
-## 🚀 Tecnologias & Ferramentas
+- Suporte técnico e service desk (N1/N2), troubleshooting e infraestrutura de TI
+- Dados e BI: Power BI, SQL, Excel e dashboards de KPIs
+- Automação: Power Automate, Power Apps, n8n, APIs REST e integrações
+- Desenvolvimento de apoio: Python, JavaScript, Java e bancos de dados
 
-### 🔹 Backend & Automação
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=microsoft-power-automate&logoColor=white"/>
-</p>
+## Stack
 
-### 🔹 Frontend & Low-Code
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_Apps-001242?style=for-the-badge&logo=microsoft-power-apps&logoColor=white"/>
-</p>
+Power BI · Power Automate · Power Apps · SQL · Excel · Python · n8n · APIs REST · Supabase/PostgreSQL · MySQL · SQLite · Docker · Git/GitHub · JavaScript · HTML/CSS · WordPress/Elementor
 
-### 🔹 Dados & BI
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoft-power-bi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-</p>
+## Experiência (resumo)
 
-### 🔹 Ferramentas & DevOps
-<p align="left">
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
----
+- **Transpetro / Petrobras Transporte** — Estagiário de TI (ago/2025–fev/2026): suporte/service desk, sistemas/infraestrutura, Power Platform e dashboards de KPIs.
+- **ConexuScript** — Freelancer de Automação e IA (fev/2026–out/2026): automações com n8n, APIs e integrações.
+- **LetraJato 3D** — Assistente Operacional e Suporte Técnico N1/N2 (set/2026–out/2026).
 
-## 📌 Projetos em Destaque
+## Projetos em destaque
 
-🔸 **Sistema de Controle de Estoque (Java + Docker + MySQL + Swing + Docker)**  
-➡ Gerenciamento completo de itens, categorias e movimentação  
-🔗 [https://github.com/RodrigoTechieX/Sistema-de-Controle-de-Estoque ](https://github.com/RodrigoTechieX/Sistema-de-Controle-de-Estoque ) 
+- **[Data Flow](https://github.com/RodrigoTechieX/Data-Flow-SGBD)** — sistema em Python com SQLite para organização e gestão de dados.
+- **[MedCore](https://github.com/RodrigoTechieX/MedCore-Sistema)** — sistema web para gestão em saúde com Python/Flask, MySQL e Docker.
+- **[Casa do Óleo](https://github.com/RodrigoTechieX/Casa-do-oleo-SGE)** — sistema acadêmico de gestão com Java/Swing, MySQL e Docker.
+- **PierView** — projeto SaaS com Supabase/PostgreSQL, apresentado no [portfólio](https://rodrigoferreiratech.com.br).
+- **Formezvoo** — site em WordPress/Elementor, apresentado no [portfólio](https://rodrigoferreiratech.com.br).
 
-🔸 **Sistema de Gestão de Dados (Python + Tkinter + Tkinter)**  
-➡ Interface completa para gerenciamento de informações  
-🔗 [https://github.com/RodrigoTechieX/Sistema-de-controle-de-dados](https://github.com/RodrigoTechieX/Sistema-de-controle-de-dados)  
+## Formação
 
-🔸 **Website Temático (HTML + CSS)**  
-➡ Meu primeiro projeto web, totalmente responsivo  
-🔗 [https://github.com/RodrigoTechieX/Site  ](https://github.com/RodrigoTechieX/Site)
-
-🔸 **Sistema Web para Gestão de Clínicas e Hospitais (Python + Html/Css/Js + MySQL + Docker)**  
-➡ Projeto para gestão administrativa e operacional de unidades de saúde  
-🔗 [https://github.com/RodrigoTechieX/MedCore-Sistema  ](https://github.com/RodrigoTechieX/MedCore-Sistema)
-
-
----
-
-## 📊 Estatísticas
-
-<div align="center" style="display:flex; flex-direction:column; gap:15px;">
-
-<!-- GitHub Stats -->
-<a href="https://github.com/RodrigoTechieX">
-  <img align="center" src="https://github-readme-stats-fast.vercel.app/api?username=RodrigoTechieX&show_icons=true&theme=dark&count_private=true&hide_border=false&hide_title=false&border_radius=12" alt="RodrigoTechieX GitHub Stats" />
-</a>
-
-<!-- Top Linguagens -->
-<a href="https://github.com/RodrigoTechieX">
-  <img align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=RodrigoTechieX&layout=compact&langs_count=6&theme=dark&hide_border=false&border_radius=12" alt="Top Linguagens" />
-</a>
-
-
-</div>
-
----
-
-<p align="center">
-  <em>“A evolução nunca para — cada linha de código é um passo adiante.”</em>
-</p>
+Análise e Desenvolvimento de Sistemas — IBMR, concluída em dez/2025.
